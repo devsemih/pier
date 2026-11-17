@@ -1,0 +1,41 @@
+name: Pier
+options:
+  bundleIdPrefix: com.odinstudio
+  developmentLanguage: en
+  deploymentTarget:
+    macOS: "15.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "15.0"
+    SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
+    SWIFT_APPROACHABLE_CONCURRENCY: YES
+targets:
+  Pier:
+    type: application
+    platform: macOS
+    sources:
+      - path: Pier
+        excludes:
+          - "Resources/Pier.icon"
+      # Icon Composer icon; macOS adapts it to light, dark and tinted appearances
+      - path: Pier/Resources/Pier.icon
+        type: file
+        buildPhase: resources
+    configFiles:
+      Debug: Config/Pier.xcconfig
+      Release: Config/Pier.xcconfig
+    settings:
+      base:
+        PRODUCT_NAME: Pier
+        PRODUCT_BUNDLE_IDENTIFIER: com.odinstudio.pier
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Pier
+        INFOPLIST_KEY_LSUIElement: YES
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.developer-tools
+        INFOPLIST_KEY_NSHumanReadableCopyright: "© 2026 Odin Studio"
+        ENABLE_HARDENED_RUNTIME: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: Pier
