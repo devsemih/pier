@@ -93,4 +93,4 @@ Pier.app/Contents/MacOS/Pier -demo YES -appearance dark
 
 ## License
 
-MIT © 2026 Odin Studio
+MIT © 2026 Semih Aslan
