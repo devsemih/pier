@@ -53,6 +53,8 @@ Pier answers that before you have to ask. Every dev server, database and tool li
 2. Drag Pier to Applications and open it. It's signed and notarized by Apple.
 3. Look for the dot grid in your menu bar.
 
+Pier requires macOS 15 or later.
+
 Pier doesn't show a Dock icon. To quit, open the panel and choose **Quit Pier** from the `···` menu, or right-click the menu bar icon.
 
 ## How it works
